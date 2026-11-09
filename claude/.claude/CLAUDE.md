@@ -25,6 +25,10 @@
 - After successfully creating a GitHub PR, if `NUGGET_SESSION_ID` is set, run `nug pr add <created-pr-url>` before reporting completion. Use the URL returned by PR creation.
 - If registration fails, report the PR URL and registration error. Do not retry PR creation. Never generate or replace the session ID.
 
+## Worktree Tracking
+- After successfully creating a Git worktree, if `NUGGET_SESSION_ID` is set, run `nug worktree add <created-worktree-path>` before reporting completion. Use the path of the worktree just created.
+- If registration fails, report the worktree path and registration error. Do not retry worktree creation. Never generate or replace the session ID.
+
 ## Planning
 - Always ask clarifying questions before finalizing a plan
 
