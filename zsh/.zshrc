@@ -57,7 +57,7 @@ unsetopt EXTENDED_HISTORY
 
 # play nicely with tmux workflow
 bindkey -s '^f' "tmux-sessionizer\n"
-bindkey -s '^g' "amux-sessionizer\n"
+bindkey -s '^g' "nmux-sessionizer\n"
 
 # fix option+arrow word moving in iterm
 bindkey "\e\e[D" backward-word # ⌥←
@@ -123,7 +123,7 @@ alias ds='devspace run shell'
 alias jql="jq -C | less -R"
 
 alias tks='tmux kill-server'
-alias tkss='amux-sessionizer --destroy'
+alias tkss='nmux-sessionizer --destroy'
 
 alias paths="echo \$PATH | tr : '\n'"
 
