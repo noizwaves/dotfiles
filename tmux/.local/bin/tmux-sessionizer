@@ -5,7 +5,7 @@ if [[ $# -eq 1 ]]; then
     selected=$1
 else
     selected=$(
-        for root in "$HOME/workspace" "$HOME/workspace/.worktrees"; do
+        for root in "$HOME/workspace/repos" "$HOME/workspace/worktrees" "$HOME/workspace"; do
             [[ -d "$root" ]] || continue
             fd --follow --type d --max-depth 1 --no-ignore . "$root"
         done | sed 's:/$::' | fzf
