@@ -51,3 +51,7 @@
 	cmd = hunk difftool \"$LOCAL\" \"$REMOTE\" \"$MERGED\"
 [difftool]
 	prompt = false
+
+# Work Mac signs with its on-disk key instead of 1Password
+[includeIf "gitdir:/Users/adam.neumann/"]
+	path = .gitconfig_inc_work
