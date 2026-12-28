@@ -62,9 +62,7 @@
 ## Shell & Tooling
 - Use `fd` instead of `find` for shell-level file finding (`find` is blocked in Claude Code)
 - Prefer the agent's built-in file-search and content-search tools when it has them; otherwise use `fd` for files and `rg` for content
-- For JSON querying and manipulation: use `jq` for simple single-expression queries; use `node-safe` for anything more complex (multi-step logic, conditionals, transformations). Multi-line node scripts can be condensed to a single line with semicolons: `node-safe -e 'const x = ...; console.log(...)'`
-- Always use `node-safe` to execute Node scripts or expressions — never invoke `node` directly
-  - node-safe only has access to files under `$PWD`. Copy any required files (downloaded data, absolute-path inputs) into `./.tmp` before invoking node-safe, then reference them by their absolute path.
+- Use `jq` for JSON querying and manipulation
 - Use `gh-file-view` to read remote files and `rgh` to search code
 
 ## Bug Fixes
