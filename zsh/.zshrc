@@ -322,8 +322,12 @@ function rust-scratch() {
   echo "rust-scratch in $(pwd)"
 }
 
+# workspace
+eval "$(command ws shell-init)"
+
 # Claude commands
 export CLAUDE_CODE_NO_FLICKER=1
+alias claude="claude --model claude-opus-5-6"
 alias c="codex"
 
 function claude-scratch() {
