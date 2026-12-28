@@ -1,5 +1,9 @@
 # User Preferences
 
+## General
+- Write documents for human readers by default. Write for AI agents only when explicitly requested.
+- Make only the changes required to complete the request. If you notice other improvements or cleanup opportunties, mention them briefly in your final response and leave them unimplemented.
+
 ## PR Creation
 - Always create PRs as drafts unless explicitly told not to
 - Never add "Generated with Claude Code" or any Claude attribution to PR descriptions
@@ -33,6 +37,7 @@
 - Always ask clarifying questions before finalizing a plan
 
 ## Git
+- Do not commit research or documentation files unless explicitly instructed to do so.
 - Do not use command substitution (`$(...)`) in git commit messages — pass the message directly with `-m`
 - Always prefix new git branches with `an--` (e.g., `an--feature-name`)
 - Use semantic commit messages with the format `type: message` (e.g., `feat: Add user auth`, `fix: Prevent duplicate submissions`)
@@ -57,7 +62,7 @@
 - Default to GitHub code search first — local repos may be out of date or in a WIP state
 - Use `rgh <query>` or `gh search code --owner Gusto "search query"`. Fall back to the GitHub MCP `search_code` tool if the CLIs are unavailable or lack the required functionality
 - For local search (only when exploring already-cloned repos): use the agent's content-search tool or `rg`, but be aware local copies may not reflect upstream
-- To clone a repo after finding it: `gh repo clone Gusto/<repo-name> ~/workspace/<repo-name>`
+- To clone a repo after finding it: `gh repo clone Gusto/<repo-name> ~/workspace/repos/<repo-name>`
 
 ## Shell & Tooling
 - Use `fd` instead of `find` for shell-level file finding (`find` is blocked in Claude Code)
