@@ -19,11 +19,11 @@ Support for macOS, Ubuntu, and devcontainers.
 
 ### Named terminal sessions
 
-Press `Ctrl+G` in the shell or tmux `prefix` then `g` to search, open, or create work sessions with `nmux-sessionizer`. The terminal title uses the session name. `Ctrl+F` and tmux `prefix` then `f` open the directory picker instead.
+Press `Ctrl+G` in the shell or tmux `prefix` then `g` to search, open, or create work sessions with `ws-sessionizer`. The terminal title uses the session name. `Ctrl+F` and tmux `prefix` then `f` open the directory picker instead.
 
 `tkss` permanently ends the current session, and `tkss -a` ends all others. `tks` stops the tmux server but keeps saved sessions.
 
-`nmux-sessionizer` comes from [nugget](https://github.com/noizwaves/nugget). Run `bin/install` in that repository before using these shortcuts. Its README covers restoring, renaming, and destroying sessions.
+`ws-sessionizer` comes from [ws](https://github.com/noizwaves/ws). Run `bin/install` in that repository before using these shortcuts. Its README covers restoring, renaming, and destroying sessions.
 
 ### Feedback on Problems
 
