@@ -5,6 +5,11 @@ echo "Installing dotfiles for botbox"
 
 sudo pacman -S --needed --noconfirm stow
 
+if ! command -v grab &>/dev/null; then
+  curl --silent https://raw.githubusercontent.com/noizwaves/grab/main/install.sh | bash
+fi
+$HOME/.local/bin/grab --config-path grab/.grab install
+
 # remove any defaults
 rm -f $HOME/.gitconfig $HOME/.gitconfig_inc_gusto $HOME/.gitignore $HOME/.config/starship.toml $HOME/.zshenv $HOME/.zshrc
 rm -f $HOME/.config/mimeapps.list $HOME/.config/powerdevilrc

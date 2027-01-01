@@ -323,7 +323,7 @@ function rust-scratch() {
 }
 
 # workspace
-eval "$(command ws shell-init)"
+command -v ws >/dev/null && eval "$(command ws shell-init)"
 
 # Claude commands
 export CLAUDE_CODE_NO_FLICKER=1
