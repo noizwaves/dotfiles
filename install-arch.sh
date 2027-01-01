@@ -8,6 +8,9 @@ if ! command -v grab &>/dev/null; then
 fi
 $HOME/.local/bin/grab --config-path grab/.grab install
 
+# Herdr desktop app
+yay -S --needed herdr-app-bin herdr-core-bin
+
 # remove any defaults
 rm -f $HOME/.gitconfig $HOME/.gitconfig_inc_gusto $HOME/.gitignore $HOME/.config/starship.toml $HOME/.zshenv $HOME/.zshrc
 

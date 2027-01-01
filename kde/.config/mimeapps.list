@@ -2,6 +2,7 @@
 application/pdf=org.gnome.Evince.desktop;
 x-scheme-handler/http=firefox.desktop;
 x-scheme-handler/https=firefox.desktop;
+x-scheme-handler/obsidian=md.obsidian.Obsidian.desktop;
 
 [Default Applications]
 application/pdf=org.gnome.Evince.desktop;
@@ -10,3 +11,5 @@ x-scheme-handler/claude-cli=claude-code-url-handler.desktop
 x-scheme-handler/codex=chatgpt.desktop
 x-scheme-handler/http=firefox.desktop;
 x-scheme-handler/https=firefox.desktop;
+x-scheme-handler/obsidian=md.obsidian.Obsidian.desktop
+x-scheme-handler/fastmail=com.fastmail.Fastmail.desktop
