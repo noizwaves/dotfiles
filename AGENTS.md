@@ -6,7 +6,7 @@ Personal dotfiles repo using [GNU Stow](https://www.gnu.org/software/stow/) for 
 
 - Each directory (e.g., `zsh/`, `git/`, `starship/`, `ghostty/`) is a stow package
 - `.stowrc` configures `--no-folding` (individual symlinks, not directory symlinks) and `--dotfiles`
-- `install` script dispatches to platform-specific installers (macOS, Ubuntu, devcontainers, Arch, server)
+- `install` script dispatches to platform-specific installers (macOS, Ubuntu, devcontainers, Arch, server, botbox)
 - `personal.Brewfile` and `aptfile-*` manage package installs
 
 ## Key Packages
