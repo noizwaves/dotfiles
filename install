@@ -4,6 +4,8 @@ echo "Installing noizwaves dotfiles"
 
 if [[ "$(hostname)" =~ 'odroid' ]]; then
   ./install-server.sh
+elif [[ "$(hostname)" == 'botbox' ]]; then
+  ./install-botbox.sh
 elif [[ $OSTYPE == 'darwin'* ]]; then
   ./install-macos.sh
 elif [[ "$REMOTE_CONTAINERS" == 'true' ]] || test -f "/.dockerenv"; then
