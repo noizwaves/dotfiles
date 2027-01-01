@@ -1,0 +1,15 @@
+[user]
+	name = solderwick
+	email = 376131806+solderwick@users.noreply.github.com
+	signingkey = ~/.ssh/id_ed25519
+[gpg "ssh"]
+	program = ssh-keygen
+# Use the gh login, as this account has no SSH key for GitHub
+[url "https://github.com/"]
+	insteadOf = https://github.com/
+[credential "https://github.com"]
+	helper =
+	helper = !gh auth git-credential
+[credential "https://gist.github.com"]
+	helper =
+	helper = !gh auth git-credential
