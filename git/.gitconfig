@@ -45,6 +45,10 @@
 	format = ssh
 [gpg "ssh"]
 	program = /opt/1Password/op-ssh-sign
+# The solderwick account signs as itself and reaches GitHub over HTTPS.
+# Must stay above the SSH rewrite below: the first matching rewrite wins.
+[includeIf "gitdir:/home/solderwick/"]
+	path = .gitconfig_inc_solderwick
 [url "git@github.com:"]
 	insteadOf = https://github.com/
 [difftool "hunk"]
